@@ -11,13 +11,8 @@ class _FeedState extends State<Feed> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        centerTitle: true,
-        title: const Text('Feedpage'),
-      ),
-      body: const Center(
-        child: Text("Feed Page"),
-      ),
+      appBar: AppBar(centerTitle: true, title: const Text('Feedpage')),
+      body: const Center(child: Text("Feed Page")),
     );
   }
 }

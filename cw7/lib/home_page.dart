@@ -11,13 +11,8 @@ class _HomeState extends State<Home> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        centerTitle: true,
-        title: const Text('Homepage'),
-      ),
-      body: const Center(
-        child: Text("Home Page"),
-      ),
+      appBar: AppBar(centerTitle: true, title: const Text('Homepage')),
+      body: const Center(child: Text("Home Page")),
     );
   }
 }

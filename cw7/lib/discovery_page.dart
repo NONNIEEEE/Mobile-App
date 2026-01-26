@@ -11,13 +11,8 @@ class _DiscoveryState extends State<Discovery> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        centerTitle: true,
-        title: const Text('Discoverypage'),
-      ),
-      body: const Center(
-        child: Text("Discovery Page"),
-      ),
+      appBar: AppBar(centerTitle: true, title: const Text('Discoverypage')),
+      body: const Center(child: Text("Discovery Page")),
     );
   }
 }

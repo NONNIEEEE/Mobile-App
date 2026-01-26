@@ -11,13 +11,8 @@ class _LibraryState extends State<Library> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        centerTitle: true,
-        title: const Text('Librarypage'),
-      ),
-      body: const Center(
-        child: Text("Library Page"),
-      ),
+      appBar: AppBar(centerTitle: true, title: const Text('Librarypage')),
+      body: const Center(child: Text("Library Page")),
     );
   }
 }
